@@ -1,0 +1,59 @@
+# Default Adaptive Multi-LLM Router configuration (v2: agreement-aware, quorum-bounded, tail-aware).
+
+router:
+  max_layers: 3                 # Total proposer layers before final aggregation
+  top_k_per_layer: [3, 2, 2]    # Active models selected per intermediate layer
+  temperature: 0.2
+  aggregator_temperature: 0.1
+  run_final_aggregator: true
+  bypass_aggregator_on_layer1_single_winner: true
+  bypass_aggregator_on_unanimous_consensus: true
+  quorum_k: 2                   # Proceed after 2/3 proposers + bounded grace window to cut tail stragglers
+  quorum_wait_ms: 25000.0       # Once >=1 proposer finishes, cap wait for stalled peers before proceeding
+  straggler_grace_ms: 4000.0
+  straggler_grace_multiplier: 2.0
+  consensus_grace_ms: 500.0
+  enable_easy_fast_path: true   # Route low-complexity queries to a single small model first
+  fast_path_min_score: 0.80
+  fast_path_max_gap_to_best: 0.10
+  fast_path_max_complexity: 0.30
+  update_posterior_quality_priors: true
+
+scorer:
+  backend: tfidf                # "tfidf" (fast local CPU bi-encoder) or "transformer" (mDeBERTaV3-base / HF encoder)
+  artifact_path: artifacts/scorer_tfidf.json
+  embedding_dim: 64
+  alpha_sample_sample: 0.2
+  num_clusters: 6
+
+judges:
+  enable_self_assessment: true
+  enable_cross_assessment: true
+  normalization: minmax         # "minmax", "clip", or "zscore_sigmoid"
+  prior_weight: 1.0
+  self_weight: 1.0
+  cross_weight: 1.0
+  cross_judge_count: 1          # Only top-1 model from layer l-1 evaluates layer l-2
+  enable_saturation_dampening: true
+  saturation_dampening_factor: 0.15
+  saturated_score_cap: 0.88
+
+ranking:
+  strategy: weighted_utility    # "weighted_utility" (p95 + reliability + cost) or "lexicographic"
+  score_band_epsilon: 0.03
+  weight_quality: 1.0
+  weight_cost: 0.22
+  weight_latency: 0.20
+  weight_reliability: 0.25
+  use_p95_latency: true
+
+stopping:
+  policy: composite             # AgreementAwareStopping + BudgetAwareStopping (hard SLA guard)
+  score_threshold: 0.86
+  min_agreement: 0.65           # Require >= 2/3 canonical consensus to early-stop
+  unanimous_min_score: 0.78
+  single_model_threshold: 0.80
+  min_layers: 1
+  max_cost_usd: 0.0045          # Stop escalating to extra proposer layers once per-query spend hits SLA cap
+  max_latency_ms: 35000.0       # Stop escalating to extra proposer layers once cumulative inference hits 35s
+  convergence_delta: 0.015

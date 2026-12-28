@@ -1,0 +1,90 @@
+{"id": "cal-math-01", "domain": "math", "difficulty": 0.35, "query": "Solve for x in the quadratic equation x^2 - 7x + 12 = 0 and find the sum of its roots."}
+{"id": "cal-math-02", "domain": "math", "difficulty": 0.40, "query": "Compute the definite integral of 3x^2 + 2x from x = 0 to x = 4."}
+{"id": "cal-math-03", "domain": "math", "difficulty": 0.45, "query": "Find the remainder when 7^100 is divided by 5 using modular arithmetic."}
+{"id": "cal-math-04", "domain": "math", "difficulty": 0.30, "query": "A right triangle has legs of length 9 and 12. Calculate the hypotenuse and area."}
+{"id": "cal-math-05", "domain": "math", "difficulty": 0.50, "query": "What is the probability of drawing two aces in a row without replacement from a 52-card deck?"}
+{"id": "cal-math-06", "domain": "math", "difficulty": 0.35, "query": "Evaluate the derivative of f(x) = x^3 * ln(x) at x = e."}
+{"id": "cal-math-07", "domain": "math", "difficulty": 0.40, "query": "How many distinct permutations exist for the letters of the word MISSISSIPPI?"}
+{"id": "cal-math-08", "domain": "math", "difficulty": 0.30, "query": "Calculate the sum of the first 50 positive odd integers."}
+{"id": "cal-math-09", "domain": "math", "difficulty": 0.45, "query": "Find the determinant of the 2x2 matrix [[5, 3], [2, 4]] and compute its inverse."}
+{"id": "cal-math-10", "domain": "math", "difficulty": 0.50, "query": "Solve the recurrence a_n = 2a_{n-1} + 1 with a_0 = 0 for a_6."}
+{"id": "cal-math-11", "domain": "math", "difficulty": 0.35, "query": "If log base 2 of (x - 3) equals 5, solve for x."}
+{"id": "cal-math-12", "domain": "math", "difficulty": 0.40, "query": "Find the prime factorization of 1260 and count its positive divisors."}
+{"id": "cal-math-13", "domain": "math", "difficulty": 0.45, "query": "A geometric series has first term 6 and common ratio 1/3. Compute its infinite sum."}
+{"id": "cal-math-14", "domain": "math", "difficulty": 0.35, "query": "Compute the binomial coefficient C(10, 4) using factorial arithmetic."}
+{"id": "cal-math-15", "domain": "math", "difficulty": 0.50, "query": "Solve the system of linear equations 2x + 3y = 19 and 4x - y = 10."}
+{"id": "cal-code-01", "domain": "coding", "difficulty": 0.35, "query": "Write a Python function to detect whether a linked list contains a cycle in O(1) space."}
+{"id": "cal-code-02", "domain": "coding", "difficulty": 0.30, "query": "What is the worst-case time complexity of quicksort versus mergesort on an already sorted array?"}
+{"id": "cal-code-03", "domain": "coding", "difficulty": 0.40, "query": "Debug this Python recursion function that fails with RecursionError on negative inputs."}
+{"id": "cal-code-04", "domain": "coding", "difficulty": 0.35, "query": "Write a SQL query using window functions to rank employees by salary within each department."}
+{"id": "cal-code-05", "domain": "coding", "difficulty": 0.30, "query": "Explain why binary search requires a sorted array and state its Big-O time complexity."}
+{"id": "cal-code-06", "domain": "coding", "difficulty": 0.45, "query": "Implement a thread-safe LRU cache in Python using OrderedDict or doubly linked list."}
+{"id": "cal-code-07", "domain": "coding", "difficulty": 0.35, "query": "Write a regular expression that matches valid IPv4 addresses without leading zeros."}
+{"id": "cal-code-08", "domain": "coding", "difficulty": 0.40, "query": "Compare hash table collision resolution via open addressing versus separate chaining."}
+{"id": "cal-code-09", "domain": "coding", "difficulty": 0.30, "query": "Given an unsorted integer array, write a Python algorithm to find two numbers summing to target in O(n)."}
+{"id": "cal-code-10", "domain": "coding", "difficulty": 0.45, "query": "Explain how Dijkstra's shortest path algorithm fails when graphs contain negative edge weights."}
+{"id": "cal-code-11", "domain": "coding", "difficulty": 0.35, "query": "Write a Python generator function that yields Fibonacci numbers lazily without memory growth."}
+{"id": "cal-code-12", "domain": "coding", "difficulty": 0.40, "query": "Fix the race condition in this asyncio Python coroutine updating a shared dictionary."}
+{"id": "cal-code-13", "domain": "coding", "difficulty": 0.30, "query": "What git command interactively rebases the last three commits to squash them?"}
+{"id": "cal-code-14", "domain": "coding", "difficulty": 0.45, "query": "Write a dynamic programming algorithm for the longest increasing subsequence in O(n log n)."}
+{"id": "cal-code-15", "domain": "coding", "difficulty": 0.35, "query": "In Python, why is using a mutable list as a default function argument a common bug?"}
+{"id": "cal-logic-01", "domain": "logic", "difficulty": 0.35, "query": "All blips are zogs. Some zogs are trins. Does it necessarily follow that some blips are trins?"}
+{"id": "cal-logic-02", "domain": "logic", "difficulty": 0.45, "query": "On an island of knights who always tell the truth and knaves who always lie, A says 'We are both knaves.' Deduce what A and B are."}
+{"id": "cal-logic-03", "domain": "logic", "difficulty": 0.40, "query": "If P implies Q and not-Q holds, what logical rule allows us to deduce not-P?"}
+{"id": "cal-logic-04", "domain": "logic", "difficulty": 0.35, "query": "Identify the logical fallacy in: 'If it rains the streets are wet; the streets are wet, therefore it rained.'"}
+{"id": "cal-logic-05", "domain": "logic", "difficulty": 0.40, "query": "Five people sit in a row: Alice is left of Bob, Carol is between Bob and Dave, Eve is on the far right. Who is in the middle?"}
+{"id": "cal-logic-06", "domain": "logic", "difficulty": 0.45, "query": "Evaluate the truth table equivalence of NOT (P AND Q) using De Morgan's laws."}
+{"id": "cal-logic-07", "domain": "logic", "difficulty": 0.35, "query": "Three boxes are labeled Apples, Oranges, and Mixed, all incorrectly. How many fruits must you draw to deduce all labels?"}
+{"id": "cal-logic-08", "domain": "logic", "difficulty": 0.40, "query": "In a tournament of 16 players with single elimination, how many matches are needed to determine the champion?"}
+{"id": "cal-logic-09", "domain": "logic", "difficulty": 0.45, "query": "Determine whether the syllogism 'No reptiles are mammals; all snakes are reptiles; therefore no snakes are mammals' is valid."}
+{"id": "cal-logic-10", "domain": "logic", "difficulty": 0.40, "query": "If statement X is true if and only if statement Y is false, what is the truth value of (X OR Y)?"}
+{"id": "cal-logic-11", "domain": "logic", "difficulty": 0.35, "query": "A clock loses 4 minutes every hour. Deduce how much time it loses over 15 hours."}
+{"id": "cal-logic-12", "domain": "logic", "difficulty": 0.50, "query": "Solve the bridge and torch puzzle for four people crossing in 1, 2, 5, and 10 minutes."}
+{"id": "cal-logic-13", "domain": "logic", "difficulty": 0.40, "query": "Is the contrapositive of 'If a number is divisible by 6, it is even' logically equivalent to the original statement?"}
+{"id": "cal-logic-14", "domain": "logic", "difficulty": 0.35, "query": "Deduce the next number in the logical sequence 2, 6, 12, 20, 30, 42."}
+{"id": "cal-logic-15", "domain": "logic", "difficulty": 0.45, "query": "Three switches outside a closed room control three bulbs inside. How can you deduce which switch maps to which bulb in one entry?"}
+{"id": "cal-qa-01", "domain": "reading_qa", "difficulty": 0.20, "query": "Passage: The lighthouse on Cape Horn was automated in 1978, reducing its staff from four keepers to zero. According to the passage, in what year was the lighthouse automated?"}
+{"id": "cal-qa-02", "domain": "reading_qa", "difficulty": 0.25, "query": "Excerpt: Although solar capacity doubled in the region, grid storage remained the primary bottleneck during winter evenings. According to the author, what was the main constraint?"}
+{"id": "cal-qa-03", "domain": "reading_qa", "difficulty": 0.20, "query": "Context: The municipal library extended weekday hours until 9 PM after a resident survey showed 68% support. Why did the library extend its hours?"}
+{"id": "cal-qa-04", "domain": "reading_qa", "difficulty": 0.25, "query": "Paragraph: Dr. Lin's expedition mapped twelve hydrothermal vents along the Mariana ridge before storms forced an early return. Summarize why the expedition returned early."}
+{"id": "cal-qa-05", "domain": "reading_qa", "difficulty": 0.20, "query": "Passage: Coffee rust spread across high-altitude farms following unusually warm nights in 2022. According to the excerpt, what weather pattern preceded the outbreak?"}
+{"id": "cal-qa-06", "domain": "reading_qa", "difficulty": 0.25, "query": "Excerpt: The treaty required signatories to phase out single-use plastics in coastal ports by 2030 while exempting medical supplies. Which items were exempted?"}
+{"id": "cal-qa-07", "domain": "reading_qa", "difficulty": 0.20, "query": "Context: Transit ridership recovered fastest on express rail lines, whereas suburban bus routes lagged by 18%. According to the passage, which transit mode lagged?"}
+{"id": "cal-qa-08", "domain": "reading_qa", "difficulty": 0.25, "query": "Paragraph: Medieval scribes prepared parchment from treated calfskin, reserving the finest vellum for illuminated manuscripts. What material was vellum made from?"}
+{"id": "cal-qa-09", "domain": "reading_qa", "difficulty": 0.20, "query": "Passage: After introducing native oysters to the estuary, water clarity improved by 40% within three summers. What metric improved according to the text?"}
+{"id": "cal-qa-10", "domain": "reading_qa", "difficulty": 0.25, "query": "Excerpt: The architect chose cross-laminated timber over steel to cut embodied carbon by a third. According to the passage, why was timber selected?"}
+{"id": "cal-qa-11", "domain": "reading_qa", "difficulty": 0.20, "query": "Context: The museum acquired the ceramic vase from an estate in Kyoto in 1994 and restored its glaze in 2001. In what year was the glaze restored?"}
+{"id": "cal-qa-12", "domain": "reading_qa", "difficulty": 0.25, "query": "Paragraph: Critics praised the documentary's archival footage but noted that its narration omitted economic context. What criticism did the author report?"}
+{"id": "cal-qa-13", "domain": "reading_qa", "difficulty": 0.20, "query": "Passage: Geothermal heating supplies nearly 90% of residential buildings in Reykjavik. According to the passage, what share of homes use geothermal heat?"}
+{"id": "cal-qa-14", "domain": "reading_qa", "difficulty": 0.25, "query": "Excerpt: Two competing airlines merged their regional subsidiaries in March to reduce overlapping maintenance depots. What was the stated goal of the merger?"}
+{"id": "cal-qa-15", "domain": "reading_qa", "difficulty": 0.20, "query": "Context: Seed banks store duplicate accessions in permafrost vaults to guard against power failures and conflict. According to the text, why are duplicates stored?"}
+{"id": "cal-bio-01", "domain": "science_bio", "difficulty": 0.35, "query": "Which organelle generates the majority of cellular ATP via oxidative phosphorylation in eukaryotic cells?"}
+{"id": "cal-bio-02", "domain": "science_bio", "difficulty": 0.40, "query": "Explain the role of RNA polymerase during transcription from a DNA template strand."}
+{"id": "cal-bio-03", "domain": "science_bio", "difficulty": 0.35, "query": "Which immunoglobulin isotype is the first antibody secreted during a primary humoral immune response?"}
+{"id": "cal-bio-04", "domain": "science_bio", "difficulty": 0.40, "query": "In enzyme kinetics, how does a competitive inhibitor affect apparent Km and Vmax?"}
+{"id": "cal-bio-05", "domain": "science_bio", "difficulty": 0.35, "query": "What phase of mitosis aligns sister chromatids along the cell's equatorial plate?"}
+{"id": "cal-bio-06", "domain": "science_bio", "difficulty": 0.40, "query": "In pharmacology, which cytochrome P450 enzyme family metabolizes the largest fraction of clinical drugs?"}
+{"id": "cal-bio-07", "domain": "science_bio", "difficulty": 0.35, "query": "Which hormone secreted by pancreatic beta cells lowers blood glucose by promoting cellular uptake?"}
+{"id": "cal-bio-08", "domain": "science_bio", "difficulty": 0.45, "query": "Explain how mRNA vaccines elicit adaptive immunity without introducing live pathogens."}
+{"id": "cal-bio-09", "domain": "science_bio", "difficulty": 0.35, "query": "What structural bond links consecutive amino acids in a polypeptide protein chain?"}
+{"id": "cal-bio-10", "domain": "science_bio", "difficulty": 0.40, "query": "During photosynthesis, in which chloroplast compartment does the Calvin cycle fix carbon dioxide?"}
+{"id": "cal-bio-11", "domain": "science_bio", "difficulty": 0.40, "query": "Which ion channel influx triggers rapid depolarization during a mammalian neuron action potential?"}
+{"id": "cal-bio-12", "domain": "science_bio", "difficulty": 0.35, "query": "In Mendelian genetics, what phenotypic ratio appears in an F2 cross between two monohybrid heterozygotes?"}
+{"id": "cal-bio-13", "domain": "science_bio", "difficulty": 0.45, "query": "What is the biochemical function of telomerase in maintaining eukaryotic chromosome ends?"}
+{"id": "cal-bio-14", "domain": "science_bio", "difficulty": 0.35, "query": "Which blood vessel type carries oxygenated blood away from the left ventricle of the heart?"}
+{"id": "cal-bio-15", "domain": "science_bio", "difficulty": 0.40, "query": "Identify the rate-limiting enzyme of glycolysis regulated allosterically by ATP and fructose-2,6-bisphosphate."}
+{"id": "cal-simple-01", "domain": "simple_general", "difficulty": 0.10, "query": "What is the capital of Japan?"}
+{"id": "cal-simple-02", "domain": "simple_general", "difficulty": 0.10, "query": "What is 14 + 29?"}
+{"id": "cal-simple-03", "domain": "simple_general", "difficulty": 0.10, "query": "How many days are in a standard leap year?"}
+{"id": "cal-simple-04", "domain": "simple_general", "difficulty": 0.10, "query": "What is the chemical symbol for gold?"}
+{"id": "cal-simple-05", "domain": "simple_general", "difficulty": 0.10, "query": "Who wrote the play Romeo and Juliet?"}
+{"id": "cal-simple-06", "domain": "simple_general", "difficulty": 0.10, "query": "What is 9 * 8?"}
+{"id": "cal-simple-07", "domain": "simple_general", "difficulty": 0.10, "query": "Which planet is closest to the Sun?"}
+{"id": "cal-simple-08", "domain": "simple_general", "difficulty": 0.10, "query": "Convert 3 kilometers into meters."}
+{"id": "cal-simple-09", "domain": "simple_general", "difficulty": 0.10, "query": "What language is primarily spoken in Brazil?"}
+{"id": "cal-simple-10", "domain": "simple_general", "difficulty": 0.10, "query": "What is 100 - 37?"}
+{"id": "cal-simple-11", "domain": "simple_general", "difficulty": 0.10, "query": "How many continents are there on Earth?"}
+{"id": "cal-simple-12", "domain": "simple_general", "difficulty": 0.10, "query": "What is the freezing point of water in Celsius?"}
+{"id": "cal-simple-13", "domain": "simple_general", "difficulty": 0.10, "query": "Name the largest ocean on Earth."}
+{"id": "cal-simple-14", "domain": "simple_general", "difficulty": 0.10, "query": "What is 64 / 8?"}
+{"id": "cal-simple-15", "domain": "simple_general", "difficulty": 0.10, "query": "What is the capital of Italy?"}

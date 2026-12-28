@@ -1,0 +1,93 @@
+# Heterogeneous multi-LLM model pool verified live on NVIDIA NIM (OpenAI-compatible API).
+# Pricing values are realistic reference per-1M token rates (USD) for cost-Pareto tracking.
+# Latency priors (ms) reflect observed end-to-end NIM response latency.
+# Reasoning models carry generous max_tokens budgets so reasoning_content does not starve content.
+# Run `adaptiverouter check-nim` to verify active model slugs against /v1/models.
+
+provider:
+  name: nvidia_nim
+  base_url: https://integrate.api.nvidia.com/v1
+  api_key_env: NVIDIA_API_KEY
+  rpm_limit: 36
+  max_concurrency: 4
+  timeout_s: 50.0
+  max_retries: 4
+
+models:
+  - id: inkling-2-mini
+    api_model: thinkingmachines/inkling-2-mini
+    tier: small
+    input_cost_per_1m: 0.08
+    output_cost_per_1m: 0.16
+    latency_prior_ms: 720.0
+    max_tokens: 3072
+    is_reasoning: true
+    quality_prior: 0.56
+    domains: [general, reading_qa]
+    description: Fast, low-cost small model for simple queries, QA, and rapid screening.
+
+  - id: nemotron-3-nano-30b
+    api_model: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
+    tier: small
+    input_cost_per_1m: 0.12
+    output_cost_per_1m: 0.24
+    latency_prior_ms: 825.0
+    max_tokens: 4096
+    is_reasoning: true
+    quality_prior: 0.68
+    domains: [reading_qa, science_bio, general]
+    description: Efficient 30B-A3B reasoning MoE balancing low cost with solid comprehension.
+
+  - id: nemotron-3.5-lightning-30b
+    api_model: nvidia/nemotron-3.5-lightning-30b-a3b
+    tier: mid
+    input_cost_per_1m: 0.20
+    output_cost_per_1m: 0.40
+    latency_prior_ms: 1050.0
+    max_tokens: 4096
+    is_reasoning: true
+    quality_prior: 0.76
+    domains: [science_bio, reading_qa, general]
+    description: Mid-tier 30B-A3B MoE strong in scientific knowledge, reading QA, and synthesis.
+
+  - id: qwen4-35b-a3b
+    api_model: qwen/qwen4-35b-a3b
+    tier: mid
+    input_cost_per_1m: 0.22
+    output_cost_per_1m: 0.45
+    latency_prior_ms: 850.0
+    max_tokens: 4096
+    is_reasoning: true
+    quality_prior: 0.80
+    domains: [math, logic, coding]
+    description: Fast 35B-A3B MoE excelling at mathematics, formal reasoning, and algorithmic tasks.
+
+  - id: laguna-xs-2.1
+    api_model: poolside/laguna-xs-2.1
+    tier: strong
+    input_cost_per_1m: 0.35
+    output_cost_per_1m: 0.70
+    latency_prior_ms: 1850.0
+    max_tokens: 1536
+    is_reasoning: false
+    quality_prior: 0.82
+    domains: [coding, logic]
+    description: Code-specialized model excelling at programming, debugging, and structured logic.
+
+  - id: nemotron-3.5-super-120b
+    api_model: nvidia/nemotron-3.5-super-vl-120b-a12b
+    tier: strong
+    input_cost_per_1m: 0.60
+    output_cost_per_1m: 1.20
+    latency_prior_ms: 1200.0
+    max_tokens: 4096
+    is_reasoning: true
+    quality_prior: 0.88
+    domains: [reading_qa, science_bio, logic, math, coding, general]
+    description: Frontier 120B-A12B MoE generalist and high-accuracy final aggregator.
+
+baselines:
+  cheap_model_id: inkling-2-mini
+  strong_model_id: nemotron-3.5-super-120b
+  aggregator_model_id: nemotron-3.5-super-120b
+  sparse_judge_model_id: nemotron-3-nano-30b

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.env
+*.pt
+*.safetensors
+.DS_Store
+docs/PROJECT_LOG.md
+**/checkpoint.jsonl
+artifacts/live_calibration_checkpoint.jsonl
