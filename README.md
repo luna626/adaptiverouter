@@ -44,8 +44,7 @@ User Query x
 
 ### Key Decoupled Extension Points
 
-Every policy layer sits behind a clean Python `Protocol` so custom strategies can be injected without modifying the orchestrator:
-
+Each routing stage is defined as a Python `Protocol`, allowing strategies to be swapped without changing the router loop:
 | Component | Protocol | Built-in Implementations |
 | :--- | :--- | :--- |
 | **Operational Priors** | `PriorsProvider` | `StaticRegistryPriors`, `TelemetryEMAPriors`, `AdaptiveTelemetryPriors` (sliding-window mean+p95, reliability EWMA, Bayesian shrinkage, JSON persistence) |
